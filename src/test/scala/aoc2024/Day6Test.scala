@@ -1,7 +1,7 @@
 package org.aoc.puzzles.solutions.mine
 package aoc2024
 
-class Day6Test extends AocTestBase(2024, 6, Day6):
+class Day6Test extends AocFlatTestBase(2024, 6, Day6):
   private val exampleData1 = exampleData(1)
 
   "Part 1" should "pass example 1" in {
