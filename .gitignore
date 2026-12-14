@@ -358,3 +358,13 @@ src/test/resources/**/input.txt
 
 # eliminate Rust VSCode extension files
 /.metals/
+
+# Output folder
+/out/
+
+# Temporary backups
+*.bak
+
+# Until I can work out the local path references
+/.idea
+/.bsp
