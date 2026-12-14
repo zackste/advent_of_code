@@ -20,7 +20,7 @@ abstract class StandardAocTestBase[T <: AocBase[TPart1, TPart2], TPart1, TPart2]
         f"inline $inlineExampleCount"
       case value: Int => value
     it should f"pass example $descriptor" in {
-      withClue(data._1) {
+      withClue(f"Example data being used:\n${data._1}\n") {
         testClass doPart1 example should equal(data._2)
       }
     }
@@ -41,7 +41,9 @@ abstract class StandardAocTestBase[T <: AocBase[TPart1, TPart2], TPart1, TPart2]
         f"inline $inlineExampleCount"
       case value: Int => value
     it should f"pass example $descriptor" in {
-      testClass doPart2 example should equal(data._2)
+      withClue(f"Example data being used:\n${data._1}\n") {
+        testClass doPart2 example should equal(data._2)
+      }
     }
   }
   it should "pass input" in {
